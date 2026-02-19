@@ -7,7 +7,7 @@ def filtro(numeros):
             pares.append(numero)
     return pares
 print("Digite 6 números")
-for i in range(1, 6):
+for i in range(1, 7):
     numero = int(input(f"Digite o {i} numero: "))
     numeros.append(numero)
 print(numeros)
